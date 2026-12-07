@@ -1,19 +1,120 @@
-<h1 align="center">Hi 👋, I'm Chinmay</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-
-- 📫 How to reach me **shandilyachinmay@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/chinmay-shandilya-90427128a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="chinmay" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/shandilyachinmay" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="shandilyachinmay" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1500&color=00E676&center=true&vCenter=true&width=760&height=70&lines=CHINMAY+SHANDILYA;QUANT+%2F%2F+ML+%2F%2F+BACKEND" alt="Chinmay Shandilya: Quant, ML, Backend" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p align="center"><code>// a terminal view of my work, open to six-month internships //</code></p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=autokade&show_icons=true&locale=en&layout=compact" alt="autokade" /></p>
+```text
+ chinmay@thapar
+ ───────────────────────────────────────────────────────────
+  Degree ........ B.Tech Computer Engineering (May 2027)
+  Elective ...... Derivatives and Financial Markets
+  Focus ......... Quant research · ML forecasting · Python backends
+  Certified ..... Azure Fundamentals (AZ-900) · IBM Data Science
+  Languages ..... Python · SQL · JavaScript · TypeScript · Java · C++
+  Based in ...... Patiala, India
+  Status ........ ● available for a full-time six-month internship
+ ───────────────────────────────────────────────────────────
+```
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=autokade&show_icons=true&locale=en" alt="autokade" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=autokade&" alt="autokade" /></p>
+## `$ cat focus.map`
+
+```mermaid
+mindmap
+  root((Chinmay))
+    Quant research
+      Backtesting
+      Volatility
+      Portfolio risk
+      Time series
+    ML
+      PyTorch
+      LightGBM and XGBoost
+      BERT sentiment
+      SHAP and LIME
+    Backend
+      Django
+      FastAPI
+      REST APIs
+      Market data
+    Shipping
+      Docker
+      Docker Compose
+      GitHub Actions
+      Azure basics
+```
+
+---
+
+## `$ ls ~/projects`
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[ARVIA](https://github.com/ST3ALT4/Arvia)** | NSE research platform: ML forecasting, a screener over 101 stocks, a 5/20/60-day outlook score, a daily market digest and a 2024–2026 hold-out backtest against buy-and-hold | `Django` `PyTorch` `LightGBM` `XGBoost` `Docker` |
+| **Market Risk Pipeline** | BERT sentiment, LSTM forecasts and GARCH volatility fused into one portfolio risk score with 5-day forecasts and allocation signals | `BERT` `LSTM` `GARCH` |
+| **Binance Futures Bot** | Rules-based trading with a signal engine, news-driven auto-trade, risk manager, Telegram alerts and a live web UI | `Python` `Binance API` |
+| **SafeSpaceAI** | Three data pipelines (sensors, DASS-21, voice) at 85%+ accuracy, served to Next.js through FastAPI; Docker cut setup time by 60% | `FastAPI` `Docker` `SHAP` |
+| **A/B Test Analysis** | Caught a Simpson's paradox where the aggregate result contradicted every segment | `Python` `Excel` |
+
+<p align="center">
+  <a href="https://github.com/ST3ALT4/Arvia">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ST3ALT4&repo=Arvia&theme=radical&hide_border=true" alt="ARVIA repo card" />
+  </a>
+</p>
+
+---
+
+## `$ ./arvia --explain`
+
+```mermaid
+flowchart LR
+    A([yfinance<br/>market data]) --> B[feature<br/>engineering]
+    B --> C[9 models<br/>PyTorch · LightGBM · XGBoost]
+    C --> D{{outlook score<br/>5D · 20D · 60D}}
+    D --> E[(hold-out backtest<br/>vs buy-and-hold)]
+    D --> F[daily digest<br/>+ research briefs]
+```
+
+---
+
+## `$ cat questions.txt`
+
+> **Does a model that looks good in-sample survive a hold-out?**
+> I test forecasts on a 2024–2026 hold-out against a buy-and-hold baseline.
+>
+> **Can sentiment, trend and volatility say more together than alone?**
+> My risk pipeline fuses BERT, LSTM and GARCH into one score.
+>
+> **Does an aggregate ever lie?**
+> It did, in my A/B test: the totals said one thing and every segment said the opposite.
+
+---
+
+## `$ tail -f roadmap.log`
+
+```text
+[ todo ]  DCF valuation of an NSE company
+[ todo ]  AWS Lambda and serverless deployment
+[ todo ]  CI pipelines for my ML projects
+```
+
+---
+
+## `$ git log --stat`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=autokade&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=autokade&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+</p>
+
+---
+
+## `$ contact --me`
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/chinmay-shandilya-90427128a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.leetcode.com/shandilyachinmay"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:shandilyachinmay@gmail.com"><img src="https://img.shields.io/badge/Email-00E676?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
+</p>
