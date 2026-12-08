@@ -1,0 +1,33 @@
+# Draws a snake that "eats" your contribution graph and publishes it to the `output` branch,
+# which the README then loads as an image.
+name: generate-snake                      # name shown in the Actions tab
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"                # rerun every 12 hours so the snake tracks new contributions
+  workflow_dispatch:                      # adds a "Run workflow" button for a manual first run
+  push:
+    branches: [main]                      # also run whenever you push to main
+
+permissions:
+  contents: write                         # lets the job push the generated SVGs to the output branch
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest                # GitHub-hosted Linux runner
+    steps:
+      - name: Generate snake SVGs
+        uses: Platane/snk@v3              # community action that builds the snake animation
+        with:
+          github_user_name: ${{ github.repository_owner }}   # your username (Autokade)
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4   # pushes a folder to a branch
+        with:
+          target_branch: output           # branch the README reads the images from
+          build_dir: dist                 # folder created by the previous step
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # built-in token, no setup needed

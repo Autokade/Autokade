@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ARVIA: NSE equity research and ML forecasting platform">
+<defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+<clipPath id="clip"><rect width="1200" height="300" rx="20"/></clipPath>
+</defs>
+<style>
+.sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+.fade{animation:fade .9s ease-out both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.blob{animation:float 10s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(40px,-24px)}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.draw{stroke-dashoffset:0!important}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="300" fill="#0d1117"/>
+<rect width="1200" height="300" fill="url(#grid)"/>
+<g filter="url(#blur)" opacity=".5">
+<circle class="blob" cx="96.0" cy="30.0" r="135.0" fill="#1f6feb"/>
+<circle class="blob" cx="960.0" cy="270.0" r="150.0" fill="#0b3d91" style="animation-delay:-5s"/>
+</g>
+
+<text class="mono fade" x="64" y="62" font-size="13" fill="#58a6ff" letter-spacing="2">★ FEATURED · QUANT RESEARCH</text>
+<text class="sans fade" x="62" y="118" font-size="48" font-weight="800" letter-spacing="-1" fill="#e6edf3" style="animation-delay:.1s">ARVIA</text>
+<text class="sans fade" x="64" y="152" font-size="19" fill="#c9d1d9" style="animation-delay:.2s">NSE equity research and ML forecasting platform</text>
+<text class="sans fade" x="64" y="186" font-size="15" fill="#8b949e" style="animation-delay:.3s">Screener, combined outlook score and a daily market digest (NIFTY 50, India VIX, sectors),</text>
+<text class="sans fade" x="64" y="208" font-size="15" fill="#8b949e" style="animation-delay:.3s">tested against buy-and-hold, plus a voice research assistant running on local Ollama.</text>
+<g class="fade" style="animation-delay:.45s"><rect x="64" y="238" width="65" height="24" rx="12.0" fill="#21262d" stroke="#30363d"/><text class="mono" x="96.5" y="254.3" font-size="12" fill="#c9d1d9" text-anchor="middle">Django</text><rect x="137" y="238" width="72" height="24" rx="12.0" fill="#21262d" stroke="#30363d"/><text class="mono" x="173.0" y="254.3" font-size="12" fill="#c9d1d9" text-anchor="middle">PyTorch</text><rect x="217" y="238" width="80" height="24" rx="12.0" fill="#21262d" stroke="#30363d"/><text class="mono" x="257.0" y="254.3" font-size="12" fill="#c9d1d9" text-anchor="middle">LightGBM</text><rect x="305" y="238" width="72" height="24" rx="12.0" fill="#21262d" stroke="#30363d"/><text class="mono" x="341.0" y="254.3" font-size="12" fill="#c9d1d9" text-anchor="middle">XGBoost</text><rect x="385" y="238" width="80" height="24" rx="12.0" fill="#21262d" stroke="#30363d"/><text class="mono" x="425.0" y="254.3" font-size="12" fill="#c9d1d9" text-anchor="middle">yfinance</text><rect x="473" y="238" width="124" height="24" rx="12.0" fill="#21262d" stroke="#30363d"/><text class="mono" x="535.0" y="254.3" font-size="12" fill="#c9d1d9" text-anchor="middle">Docker Compose</text></g>
+<g class="fade" style="animation-delay:0.35s"><rect x="784" y="40" width="172" height="102" rx="12" fill="#161b22" fill-opacity=".92" stroke="#30363d"/><rect x="784" y="40" width="4" height="102" rx="2" fill="#58a6ff"/><text class="sans" x="804" y="92" font-size="30" font-weight="800" fill="#e6edf3">101</text><text class="mono" x="804" y="120" font-size="12" fill="#8b949e">NSE stocks tracked</text></g><g class="fade" style="animation-delay:0.50s"><rect x="970" y="40" width="172" height="102" rx="12" fill="#161b22" fill-opacity=".92" stroke="#30363d"/><rect x="970" y="40" width="4" height="102" rx="2" fill="#58a6ff"/><text class="sans" x="990" y="92" font-size="30" font-weight="800" fill="#e6edf3">9</text><text class="mono" x="990" y="120" font-size="12" fill="#8b949e">models benchmarked</text></g><g class="fade" style="animation-delay:0.65s"><rect x="784" y="156" width="172" height="102" rx="12" fill="#161b22" fill-opacity=".92" stroke="#30363d"/><rect x="784" y="156" width="4" height="102" rx="2" fill="#58a6ff"/><text class="sans" x="804" y="208" font-size="25" font-weight="800" fill="#e6edf3">5/20/60D</text><text class="mono" x="804" y="236" font-size="12" fill="#8b949e">outlook horizons</text></g><g class="fade" style="animation-delay:0.80s"><rect x="970" y="156" width="172" height="102" rx="12" fill="#161b22" fill-opacity=".92" stroke="#30363d"/><rect x="970" y="156" width="4" height="102" rx="2" fill="#58a6ff"/><text class="sans" x="990" y="208" font-size="25" font-weight="800" fill="#e6edf3">2024–26</text><text class="mono" x="990" y="236" font-size="12" fill="#8b949e">hold-out backtest</text></g>
+
+</g>
+<rect x=".5" y=".5" width="1199" height="299" rx="20" fill="none" stroke="#30363d"/>
+</svg>
