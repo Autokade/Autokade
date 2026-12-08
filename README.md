@@ -102,14 +102,7 @@ flowchart LR
 
 ### 📈 Activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=autokade&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=autokade&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=autokade&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" alt="Contribution graph" />
-</p>
+<img src="metrics.svg" width="100%" alt="GitHub activity, contribution calendar and languages" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Autokade/Autokade/output/github-snake-dark.svg" />

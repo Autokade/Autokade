@@ -1,0 +1,29 @@
+# Builds metrics.svg (activity, contribution calendar, languages) and commits it to this repo.
+# The README shows that file, so the Activity section never depends on an outside server.
+name: metrics                              # name shown in the Actions tab
+
+on:
+  schedule:
+    - cron: "30 0 * * *"                   # refresh once a day (06:00 India time)
+  workflow_dispatch:                       # "Run workflow" button for the first run
+
+permissions:
+  contents: write                          # lets the job commit metrics.svg back to the repo
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest                 # GitHub-hosted Linux runner
+    steps:
+      - uses: lowlighter/metrics@latest    # community action that renders profile metrics
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}   # your personal token, read-only (see SETUP.md)
+          user: Autokade                   # whose stats to draw
+          filename: metrics.svg            # output file the README loads
+          template: classic                # GitHub-style dark/light friendly layout
+          base: header, activity, repositories   # profile header, recent activity, repo totals
+          config_timezone: Asia/Kolkata    # show times in India time
+          plugin_isocalendar: yes          # 3D contribution calendar
+          plugin_isocalendar_duration: full-year   # cover the whole past year
+          plugin_languages: yes            # most-used languages bar
+          plugin_languages_details: percentage     # show a % next to each language
+          plugin_languages_limit: 6        # top six languages only
