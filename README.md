@@ -1,140 +1,70 @@
-<img src="assets/hero.svg" width="100%" alt="Chinmay Shandilya: Quant, Data Science, Machine Learning, DevOps" />
+<img src="assets/terminal/hero.svg" width="100%" alt="Chinmay Shandilya: quant, data science, ML and DevOps. Open to a 6-month internship, graduating May 2027." />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&height=36&lines=%3E+forecast.fit(nse_stocks);%3E+backtest(strategy%2C+vs%3D%22buy_and_hold%22);%3E+risk+%3D+bert+%2B+lstm+%2B+garch;%3E+git+push+origin+main" alt="Typing animation" />
-</p>
-
-<p align="center">
+  <code>HELP &lt;GO&gt;</code>&nbsp;
   <a href="https://www.linkedin.com/in/chinmay-shandilya-90427128a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.leetcode.com/shandilyachinmay"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:shandilyachinmay@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=autokade&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=autokade&style=for-the-badge&color=ffb000&label=TERMINAL+SESSIONS" alt="Profile views" />
 </p>
 
----
+## `2)` Open positions
 
-### ⚡ Right now
+<a href="https://github.com/ST3ALT4/Arvia"><img src="assets/terminal/arvia.svg" width="100%" alt="ARVIA: NSE equity research and ML forecasting with a 9-model ensemble and backtests against buy-and-hold" /></a>
 
-```diff
-+ shipped    InfraPulse, Terraform + Jenkins + Ansible on Azure with SLO burn-rate alerts and chaos tests
-+ shipped    NanoPaaS, push-to-deploy with Jenkins CI as code, health-checks and zero-downtime swaps
-+ applying   quantitative research and Python engineering internships (full-time, 6 months)
-+ studying   B.Tech Computer Engineering @ Thapar, elective in Derivatives and Financial Markets
-- next       Jenkins + GitOps on Kubernetes (Argo CD, canary rollouts, signed images)
-```
+<a href="https://github.com/Autokade/InfraPulse"><img src="assets/terminal/infrapulse.svg" width="100%" alt="InfraPulse: gated Terraform, Jenkins and Ansible pipeline on Azure with SLO burn-rate alerting and chaos testing" /></a>
 
----
-
-### 🛰️ Featured work
-
-<a href="https://github.com/ST3ALT4/Arvia"><img src="assets/featured-arvia.svg" width="100%" alt="ARVIA: NSE equity research and ML forecasting platform" /></a>
+<a href="https://github.com/Autokade/NanoPaaS"><img src="assets/terminal/nanopaas.svg" width="100%" alt="NanoPaaS: push-to-deploy with Jenkins, Trivy, health checks and a zero-downtime Caddy traffic swap" /></a>
 
 <details>
-<summary><b>How ARVIA works</b> (click to open)</summary>
-
+<summary><b><code>WATCHLIST &lt;GO&gt;</code></b> · six more builds (click to open)</summary>
 <br/>
 
-```mermaid
-flowchart LR
-    A([yfinance<br/>market data]) --> B[feature<br/>engineering]
-    B --> C[9 models<br/>PyTorch · LightGBM · XGBoost]
-    C --> D{{outlook score<br/>5D · 20D · 60D}}
-    D --> E[(hold-out backtest<br/>vs buy-and-hold)]
-    D --> F[daily digest<br/>+ research briefs]
-```
+| Ticker | Build | What it does | Stack |
+|:--|:--|:--|:--|
+| `RISK` | **Market Risk Pipeline** | Live market data in, one portfolio risk score out. Fuses BERT sentiment, LSTM forecasts and GARCH volatility into 5-day forecasts and allocation signals. | Python · BERT · LSTM · GARCH |
+| `BNBF` | **Binance Futures Bot** | Rules-based futures trading with a signal engine, news-driven auto-trade, a risk manager, Telegram alerts and a live web UI. | Python · Binance API · Telegram |
+| `SAFE` | **[SafeSpace AI](https://github.com/Autokade/Safespace-AI)** | Fuses sensor, DASS-21 and voice pipelines at 85%+ accuracy behind FastAPI. SHAP and LIME explain each prediction. | FastAPI · Next.js · Docker · SHAP |
+| `HANA` | **[HanaVerse](https://github.com/Autokade/Ai_anchor)** | Chat app on a local Ollama model with a real-time text-to-speech voice pipeline. | Ollama · Python · React |
+| `MAIL` | **CRM Email Engine** | Reads enquiry emails over IMAP, sorts them into four types, stores them in SQLite and exports Excel reports for a manufacturing firm. | Python · IMAP · SQLite · Excel |
+| `ABT` | **Simpson's Paradox A/B Test** | An A/B test whose overall result contradicted its segments. Found the paradox and wrote up the analysis. | Python · Pandas · Excel |
 
 </details>
 
-<a href="https://github.com/Autokade/InfraPulse"><img src="assets/featured-infrapulse.svg" width="100%" alt="InfraPulse: Terraform, Jenkins and Ansible on Azure with SLO burn-rate alerts and chaos experiments" /></a>
+## `3)` System status
 
-<details>
-<summary><b>How InfraPulse works</b> (click to open)</summary>
+<img src="assets/terminal/status.svg" width="100%" alt="Status page: quant research, ML pipelines and CI/CD operational; open to internships; learning Kubernetes and GitOps; sleep schedule degraded" />
 
-<br/>
+## `4)` Git log
 
-```mermaid
-flowchart LR
-    A([git push]) --> B[Jenkins as code<br/>tflint · Checkov · Trivy]
-    B --> C[Terraform<br/>plan · approval · apply]
-    B --> D[Ansible<br/>managed-identity deploy]
-    C --> E[(Azure VMs)]
-    D --> E
-    E --> F{{Prometheus · Loki<br/>SLO burn-rate alerts}}
-    F --> G([Discord])
-```
-
-- **Gated delivery:** tflint, Checkov, Trivy and unit-tested alert rules are hard gates; infra changes need approval
-- **No secrets in code:** managed identity for image pulls, secrets as files, Entra-only Terraform state
-- **SRE:** SLOs with multi-window burn-rate alerts, runbooks, and a chaos experiment that found (and fixed) a real flaw
-- **11 ADRs** documenting every decision, on a $100 student credit with no card
-
-</details>
-
-<a href="https://github.com/Autokade/NanoPaaS"><img src="assets/featured-nanopaas.svg" width="100%" alt="NanoPaaS: push-to-deploy platform with Jenkins CI and zero-downtime swaps" /></a>
-
----
-
-### 🧪 More builds
-
-<p align="center">
-  <img src="assets/cards/risk-pipeline.svg" width="49%" alt="Market Risk Pipeline" />
-  <img src="assets/cards/binance-bot.svg" width="49%" alt="Binance Futures Bot" />
-</p>
-<p align="center">
-  <img src="assets/cards/safespaceai.svg" width="49%" alt="SafeSpaceAI" />
-  <img src="assets/cards/hanaverse.svg" width="49%" alt="HanaVerse" />
-</p>
-<p align="center">
-  <img src="assets/cards/crm-email.svg" width="49%" alt="CRM Email Engine" />
-  <img src="assets/cards/ab-test.svg" width="49%" alt="Simpson's Paradox A/B Test" />
-</p>
-
----
-
-### 🧰 Toolbox
-
-| | |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,ts,matlab&theme=dark" height="40" alt="Python, Java, C, C++, JavaScript, TypeScript, MATLAB" /> |
-| **Quant, data and ML** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" height="40" alt="PyTorch, scikit-learn" /> <br/> ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-02A84F?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square) ![BERT](https://img.shields.io/badge/BERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![GARCH](https://img.shields.io/badge/GARCH-8957e5?style=flat-square) ![SHAP · LIME](https://img.shields.io/badge/SHAP%20·%20LIME-6e40c9?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
-| **Backend and data** | <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express,mysql,postgres,mongodb,redis,sqlite&theme=dark" height="40" alt="Django, FastAPI, Node.js, Express, MySQL, PostgreSQL, MongoDB, Redis, SQLite" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,babel,pug,figma&theme=dark" height="40" alt="React, Next.js, HTML, CSS, Tailwind, Bootstrap, Babel, Pug, Figma" /> |
-| **DevOps and cloud** | <img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,terraform,prometheus,git,azure,linux&theme=dark" height="40" alt="Docker, Jenkins, GitHub Actions, Terraform, Prometheus, Git, Azure, Linux" /> <br/> ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-F2CC0C?style=flat-square&logo=grafana&logoColor=black) ![Alertmanager](https://img.shields.io/badge/Alertmanager-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white) ![Checkov](https://img.shields.io/badge/Checkov-8957e5?style=flat-square) |
-| **Robotics and LLM apps** | <img src="https://skillicons.dev/icons?i=ros,arduino&theme=dark" height="40" alt="ROS, Arduino" /> ![Gazebo](https://img.shields.io/badge/Gazebo-FF6F00?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) |
-
----
-
-### 🏅 Experience and credentials
-
-```text
- 2023 ──● B.Tech Computer Engineering begins, Thapar Institute
-        │
- 2025 ──● UAV Engineering Intern, ELC Internship, Thapar
-        │   autonomous navigation in ROS2 + Gazebo, 20+ simulation runs, +30% path accuracy
-        │
- 2026 ──● ARVIA (NSE research platform) · NanoPaaS (push-to-deploy)
-        │   InfraPulse (IaC + SRE on Azure: SLOs, alerting, chaos engineering)
-        │
- 2027 ──○ graduating in May, open to a full-time 6-month internship
-```
+<img src="assets/terminal/gitlog.svg" width="100%" alt="Timeline as a git log: Thapar 2023, UAV internship 2025, ARVIA, NanoPaaS and InfraPulse in 2026, graduating May 2027" />
 
 <p>
-  <img src="https://img.shields.io/badge/Microsoft-Azure%20Fundamentals%20(AZ--900)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="AZ-900" />
+  <img src="https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="AZ-900" />
   <img src="https://img.shields.io/badge/IBM-Data%20Science%20Professional-054ADA?style=flat-square&logo=ibm&logoColor=white" alt="IBM Data Science" />
   <img src="https://img.shields.io/badge/Meta-Front--End%20Developer-0467DF?style=flat-square&logo=meta&logoColor=white" alt="Meta Front-End Developer" />
   <img src="https://img.shields.io/badge/GSSoC-Open%20Source%20Contributor-f78166?style=flat-square" alt="GSSoC" />
 </p>
 
----
+## `5)` Holdings
 
-### 📈 Activity
+| | |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,ts,matlab&theme=dark" height="36" alt="Python, Java, C, C++, JavaScript, TypeScript, MATLAB" /> |
+| **Quant & ML** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" height="36" alt="PyTorch, scikit-learn" /> ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-02A84F?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square) ![BERT](https://img.shields.io/badge/BERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![GARCH](https://img.shields.io/badge/GARCH-8957e5?style=flat-square) ![SHAP · LIME](https://img.shields.io/badge/SHAP%20·%20LIME-6e40c9?style=flat-square) |
+| **Backend & data** | <img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,express,postgres,mongodb,redis,sqlite&theme=dark" height="36" alt="FastAPI, Django, Node.js, Express, PostgreSQL, MongoDB, Redis, SQLite" /> |
+| **DevOps & cloud** | <img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,terraform,prometheus,azure,linux&theme=dark" height="36" alt="Docker, Jenkins, GitHub Actions, Terraform, Prometheus, Azure, Linux" /> ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-F2CC0C?style=flat-square&logo=grafana&logoColor=black) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white) ![Checkov](https://img.shields.io/badge/Checkov-8957e5?style=flat-square) |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,figma&theme=dark" height="36" alt="React, Next.js, HTML, CSS, Tailwind, Figma" /> |
+| **Robotics & LLM apps** | <img src="https://skillicons.dev/icons?i=ros,arduino&theme=dark" height="36" alt="ROS, Arduino" /> ![Gazebo](https://img.shields.io/badge/Gazebo-FF6F00?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) |
+
+## `6)` Tape
 
 <img src="metrics.svg" width="100%" alt="GitHub activity, contribution calendar and languages" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Autokade/Autokade/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Autokade/Autokade/output/github-snake.svg" />
-  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Autokade/Autokade/output/github-snake-dark.svg" />
+  <img width="100%" alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/Autokade/Autokade/output/github-snake-dark.svg" />
 </picture>
 
-<p align="center"><sub>Built with hand-made SVGs in <code>assets/</code>. Market chart in the header is illustrative.</sub></p>
+<p align="center"><sub><code>&gt; LOGOFF &lt;GO&gt;</code> · charts in the header and ARVIA panel are illustrative · all graphics are hand-built SVG in <code>assets/terminal/</code></sub></p>

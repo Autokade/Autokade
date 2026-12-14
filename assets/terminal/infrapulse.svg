@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="InfraPulse: gated Terraform, Jenkins and Ansible pipeline on Azure with SLO burn-rate alerting and chaos testing">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+.b{font-weight:700}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.fadein{animation:fadein .6s ease-out both}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}}
+.pop{animation:pop .35s ease-out both}
+@keyframes pop{from{opacity:0}}
+.draw{stroke-dasharray:2000;animation:draw 2.4s ease-out both}
+@keyframes draw{from{stroke-dashoffset:2000}to{stroke-dashoffset:0}}
+.scan{animation:scan 6s linear infinite}
+@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(var(--h))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes s0{0.00%{stroke:#232a33;fill:#0f1318}5.00%{stroke:#232a33;fill:#0f1318}5.01%{stroke:#ffb000;fill:#2a2008}11.66%{stroke:#ffb000;fill:#2a2008}11.67%{stroke:#3fb950;fill:#0d2416}96.00%{stroke:#3fb950;fill:#0d2416}100.00%{stroke:#232a33;fill:#0f1318}}.s0{animation:s0 12.0s linear infinite}@keyframes k0{0.00%{opacity:0}11.66%{opacity:0}11.67%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.k0{animation:k0 12.0s linear infinite}@keyframes s1{0.00%{stroke:#232a33;fill:#0f1318}11.67%{stroke:#232a33;fill:#0f1318}11.68%{stroke:#ffb000;fill:#2a2008}18.32%{stroke:#ffb000;fill:#2a2008}18.33%{stroke:#3fb950;fill:#0d2416}96.00%{stroke:#3fb950;fill:#0d2416}100.00%{stroke:#232a33;fill:#0f1318}}.s1{animation:s1 12.0s linear infinite}@keyframes k1{0.00%{opacity:0}18.32%{opacity:0}18.33%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.k1{animation:k1 12.0s linear infinite}@keyframes s2{0.00%{stroke:#232a33;fill:#0f1318}18.33%{stroke:#232a33;fill:#0f1318}18.34%{stroke:#ffb000;fill:#2a2008}24.99%{stroke:#ffb000;fill:#2a2008}25.00%{stroke:#3fb950;fill:#0d2416}96.00%{stroke:#3fb950;fill:#0d2416}100.00%{stroke:#232a33;fill:#0f1318}}.s2{animation:s2 12.0s linear infinite}@keyframes k2{0.00%{opacity:0}24.99%{opacity:0}25.00%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.k2{animation:k2 12.0s linear infinite}@keyframes s3{0.00%{stroke:#232a33;fill:#0f1318}25.00%{stroke:#232a33;fill:#0f1318}25.01%{stroke:#ffb000;fill:#2a2008}31.66%{stroke:#ffb000;fill:#2a2008}31.67%{stroke:#3fb950;fill:#0d2416}96.00%{stroke:#3fb950;fill:#0d2416}100.00%{stroke:#232a33;fill:#0f1318}}.s3{animation:s3 12.0s linear infinite}@keyframes k3{0.00%{opacity:0}31.66%{opacity:0}31.67%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.k3{animation:k3 12.0s linear infinite}@keyframes s4{0.00%{stroke:#232a33;fill:#0f1318}31.67%{stroke:#232a33;fill:#0f1318}31.68%{stroke:#ffb000;fill:#2a2008}38.32%{stroke:#ffb000;fill:#2a2008}38.33%{stroke:#3fb950;fill:#0d2416}96.00%{stroke:#3fb950;fill:#0d2416}100.00%{stroke:#232a33;fill:#0f1318}}.s4{animation:s4 12.0s linear infinite}@keyframes k4{0.00%{opacity:0}38.32%{opacity:0}38.33%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.k4{animation:k4 12.0s linear infinite}@keyframes s5{0.00%{stroke:#232a33;fill:#0f1318}38.33%{stroke:#232a33;fill:#0f1318}38.34%{stroke:#ffb000;fill:#2a2008}58.32%{stroke:#ffb000;fill:#2a2008}58.33%{stroke:#3fb950;fill:#0d2416}96.00%{stroke:#3fb950;fill:#0d2416}100.00%{stroke:#232a33;fill:#0f1318}}.s5{animation:s5 12.0s linear infinite}@keyframes k5{0.00%{opacity:0}58.32%{opacity:0}58.33%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.k5{animation:k5 12.0s linear infinite}@keyframes s6{0.00%{stroke:#232a33;fill:#0f1318}58.33%{stroke:#232a33;fill:#0f1318}58.34%{stroke:#ffb000;fill:#2a2008}64.99%{stroke:#ffb000;fill:#2a2008}65.00%{stroke:#3fb950;fill:#0d2416}96.00%{stroke:#3fb950;fill:#0d2416}100.00%{stroke:#232a33;fill:#0f1318}}.s6{animation:s6 12.0s linear infinite}@keyframes k6{0.00%{opacity:0}64.99%{opacity:0}65.00%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.k6{animation:k6 12.0s linear infinite}@keyframes s7{0.00%{stroke:#232a33;fill:#0f1318}65.00%{stroke:#232a33;fill:#0f1318}65.01%{stroke:#ffb000;fill:#2a2008}71.66%{stroke:#ffb000;fill:#2a2008}71.67%{stroke:#3fb950;fill:#0d2416}96.00%{stroke:#3fb950;fill:#0d2416}100.00%{stroke:#232a33;fill:#0f1318}}.s7{animation:s7 12.0s linear infinite}@keyframes k7{0.00%{opacity:0}71.66%{opacity:0}71.67%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.k7{animation:k7 12.0s linear infinite}@keyframes s8{0.00%{stroke:#232a33;fill:#0f1318}71.67%{stroke:#232a33;fill:#0f1318}71.68%{stroke:#ffb000;fill:#2a2008}78.32%{stroke:#ffb000;fill:#2a2008}78.33%{stroke:#3fb950;fill:#0d2416}96.00%{stroke:#3fb950;fill:#0d2416}100.00%{stroke:#232a33;fill:#0f1318}}.s8{animation:s8 12.0s linear infinite}@keyframes k8{0.00%{opacity:0}78.32%{opacity:0}78.33%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.k8{animation:k8 12.0s linear infinite}@keyframes hint{0.00%{opacity:0}38.33%{opacity:0}38.34%{opacity:1}58.33%{opacity:1}58.34%{opacity:0}100.00%{opacity:0}}.hint{animation:hint 12.0s linear infinite}@keyframes dep{0.00%{opacity:0}78.33%{opacity:0}78.34%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.dep{animation:dep 12.0s linear infinite}@keyframes run{0.00%{opacity:1}78.33%{opacity:1}78.34%{opacity:0}100.00%{opacity:0}}.run{animation:run 12.0s linear infinite}.toast{animation:toast 12.0s ease-out infinite}@keyframes toast{0.00%{opacity:0;transform:translateX(30px)}20.00%{opacity:0;transform:translateX(30px)}24.00%{opacity:1;transform:none}92.00%{opacity:1;transform:none}100.00%{opacity:0;transform:none}}</style>
+<defs><clipPath id="c"><rect width="1200" height="330" rx="14"/></clipPath><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern><linearGradient id="scanl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".035"/></linearGradient></defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="330" fill="#0a0c10"/><rect width="1200" height="330" fill="url(#g)"/>
+<rect width="1200" height="30" fill="#ffb000"/>
+<text x="16" y="20" font-size="13" fill="#000" class="b" >POSITION 02 · INFRA / SRE</text>
+<text x="1184" y="20" font-size="12" fill="#000" class="b" text-anchor="end" >Autokade/InfraPulse ↗</text>
+<text x="40" y="80" font-size="36" fill="#e6edf3" class="b" >InfraPulse</text>
+<text x="40" y="108" font-size="15" fill="#6e7681" >Terraform + Jenkins + Ansible on Azure · SLO burn-rate alerts · chaos tested</text>
+<rect class="s0" x="40.0" y="136" width="114" height="40" rx="5" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/>
+<text x="97.0" y="161" font-size="13" fill="#e6edf3" text-anchor="middle" >fmt</text>
+<g class="k0"><circle cx="146.0" cy="144" r="6" fill="#3fb950"/><path d="M143.0,144 l2,2.5 l4,-4.5" stroke="#000" stroke-width="1.6" fill="none"/></g>
+<path d="M156.0,156.0 h6.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect class="s1" x="165.5" y="136" width="114" height="40" rx="5" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/>
+<text x="222.5" y="161" font-size="13" fill="#e6edf3" text-anchor="middle" >tflint</text>
+<g class="k1"><circle cx="271.5" cy="144" r="6" fill="#3fb950"/><path d="M268.5,144 l2,2.5 l4,-4.5" stroke="#000" stroke-width="1.6" fill="none"/></g>
+<path d="M281.5,156.0 h6.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect class="s2" x="291.0" y="136" width="114" height="40" rx="5" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/>
+<text x="348.0" y="161" font-size="13" fill="#e6edf3" text-anchor="middle" >checkov</text>
+<g class="k2"><circle cx="397.0" cy="144" r="6" fill="#3fb950"/><path d="M394.0,144 l2,2.5 l4,-4.5" stroke="#000" stroke-width="1.6" fill="none"/></g>
+<path d="M407.0,156.0 h6.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect class="s3" x="416.5" y="136" width="114" height="40" rx="5" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/>
+<text x="473.5" y="161" font-size="13" fill="#e6edf3" text-anchor="middle" >trivy</text>
+<g class="k3"><circle cx="522.5" cy="144" r="6" fill="#3fb950"/><path d="M519.5,144 l2,2.5 l4,-4.5" stroke="#000" stroke-width="1.6" fill="none"/></g>
+<path d="M532.5,156.0 h6.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect class="s4" x="542.0" y="136" width="114" height="40" rx="5" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/>
+<text x="599.0" y="161" font-size="13" fill="#e6edf3" text-anchor="middle" >plan</text>
+<g class="k4"><circle cx="648.0" cy="144" r="6" fill="#3fb950"/><path d="M645.0,144 l2,2.5 l4,-4.5" stroke="#000" stroke-width="1.6" fill="none"/></g>
+<path d="M658.0,156.0 h6.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect class="s5" x="667.5" y="136" width="114" height="40" rx="5" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/>
+<text x="724.5" y="161" font-size="13" fill="#e6edf3" class="b" text-anchor="middle" >approve</text>
+<g class="k5"><circle cx="773.5" cy="144" r="6" fill="#3fb950"/><path d="M770.5,144 l2,2.5 l4,-4.5" stroke="#000" stroke-width="1.6" fill="none"/></g>
+<path d="M783.5,156.0 h6.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect class="s6" x="793.0" y="136" width="114" height="40" rx="5" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/>
+<text x="850.0" y="161" font-size="13" fill="#e6edf3" text-anchor="middle" >apply</text>
+<g class="k6"><circle cx="899.0" cy="144" r="6" fill="#3fb950"/><path d="M896.0,144 l2,2.5 l4,-4.5" stroke="#000" stroke-width="1.6" fill="none"/></g>
+<path d="M909.0,156.0 h6.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect class="s7" x="918.5" y="136" width="114" height="40" rx="5" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/>
+<text x="975.5" y="161" font-size="13" fill="#e6edf3" text-anchor="middle" >ansible</text>
+<g class="k7"><circle cx="1024.5" cy="144" r="6" fill="#3fb950"/><path d="M1021.5,144 l2,2.5 l4,-4.5" stroke="#000" stroke-width="1.6" fill="none"/></g>
+<path d="M1034.5,156.0 h6.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect class="s8" x="1044.0" y="136" width="114" height="40" rx="5" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/>
+<text x="1101.0" y="161" font-size="13" fill="#e6edf3" text-anchor="middle" >/readyz</text>
+<g class="k8"><circle cx="1150.0" cy="144" r="6" fill="#3fb950"/><path d="M1147.0,144 l2,2.5 l4,-4.5" stroke="#000" stroke-width="1.6" fill="none"/></g>
+<g class="hint"><text x="724.5" y="194" font-size="11" fill="#ffb000" text-anchor="middle" >⏸ waiting for human</text></g>
+<g class="dep"><text x="1160" y="80" font-size="14" fill="#3fb950" class="b" text-anchor="end" >✓ deployed @ git SHA</text></g>
+<g class="run"><text x="1160" y="80" font-size="14" fill="#ffb000" class="pulse" text-anchor="end" >● pipeline running…</text></g>
+<rect x="40" y="210" width="640" height="100" rx="6" fill="#0f1318" stroke="#232a33"/>
+<text x="52" y="230" font-size="12" fill="#ffb000" class="b" >ERROR BUDGET</text><text x="160" y="230" font-size="12" fill="#6e7681" >api availability SLO · 30d</text>
+<polyline class="draw" style="animation-duration:3s" points="54.0,240.5 64.4,241.0 74.7,241.5 85.1,242.0 95.5,242.5 105.9,243.0 116.2,243.3 126.6,243.8 137.0,244.3 147.4,244.8 157.7,245.3 168.1,245.7 178.5,246.1 188.8,246.5 199.2,246.9 209.6,247.4 220.0,247.7 230.3,248.0 240.7,248.4 251.1,249.0 261.5,249.5 271.8,249.8 282.2,250.3 292.6,250.7 302.9,251.1 313.3,251.5 323.7,251.8 334.1,252.3 344.4,252.7 354.8,253.1 365.2,253.6 375.6,254.1 385.9,254.5 396.3,255.1 406.7,255.5 417.1,256.0 427.4,256.3 437.8,256.9 448.2,260.0 458.5,263.2 468.9,266.4 479.3,269.5 489.7,272.6 500.0,275.6 510.4,278.6 520.8,278.9 531.2,279.3 541.5,279.8 551.9,280.1 562.3,280.6 572.6,281.0 583.0,281.4 593.4,281.9 603.8,282.3 614.1,282.7 624.5,283.1 634.9,283.6 645.3,283.9 655.6,284.5 666.0,284.8" fill="none" stroke="#3fb950" stroke-width="1.8"/>
+<g class="pop" style="animation-delay:2.2s"><circle cx="468.9" cy="266.4" r="5" fill="none" stroke="#f85149" stroke-width="2"/><line x1="468.9" y1="266.4" x2="508.9" y2="250" stroke="#f85149" stroke-opacity=".6"/><text x="512.9152542372881" y="254" font-size="11" fill="#f85149" class="b" >fast burn 14.4× → page</text></g>
+<g class="toast"><rect x="710" y="210" width="450" height="46" rx="6" fill="#1e1f22" stroke="#5865f2" stroke-opacity=".7"/><rect x="710" y="210" width="4" height="46" fill="#f85149"/><text x="726" y="229" font-size="12" fill="#949cf7" class="b" >#alerts</text><text x="794" y="229" font-size="11" fill="#6e7681" >Alertmanager · just now</text><text x="726" y="247" font-size="12" fill="#e6edf3" >[FIRING] ApiErrorBudgetBurn · runbook linked</text></g>
+<rect x="710" y="270" width="73" height="26" rx="13" fill="#58a6ff" fill-opacity=".1" stroke="#58a6ff" stroke-opacity=".45"/><text x="746.55" y="287" font-size="12" fill="#58a6ff" text-anchor="middle" >11 ADRs</text>
+<rect x="791.1" y="270" width="153" height="26" rx="13" fill="#bc8cff" fill-opacity=".1" stroke="#bc8cff" stroke-opacity=".45"/><text x="867.8000000000001" y="287" font-size="12" fill="#bc8cff" text-anchor="middle" >no secrets in code</text>
+<rect x="952.5" y="270" width="204" height="26" rx="13" fill="#3fb950" fill-opacity=".1" stroke="#3fb950" stroke-opacity=".45"/><text x="1054.75" y="287" font-size="12" fill="#3fb950" text-anchor="middle" >chaos: flaw found + fixed</text>
+<rect class="scan" style="--h:330px" width="1200" height="40" fill="url(#scanl)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="329" rx="14" fill="none" stroke="#232a33"/>
+</svg>

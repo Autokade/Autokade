@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="NanoPaaS: push-to-deploy with Jenkins, Trivy, health checks and a zero-downtime Caddy traffic swap">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+.b{font-weight:700}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.fadein{animation:fadein .6s ease-out both}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}}
+.pop{animation:pop .35s ease-out both}
+@keyframes pop{from{opacity:0}}
+.draw{stroke-dasharray:2000;animation:draw 2.4s ease-out both}
+@keyframes draw{from{stroke-dashoffset:2000}to{stroke-dashoffset:0}}
+.scan{animation:scan 6s linear infinite}
+@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(var(--h))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes p1{0.00%{opacity:0}-1.00%{opacity:0}-0.99%{opacity:1}50.00%{opacity:1}50.01%{opacity:0}100.00%{opacity:0}}.p1{animation:p1 10.0s linear infinite}@keyframes p2{0.00%{opacity:0}50.00%{opacity:0}50.01%{opacity:1}100.00%{opacity:1}100.01%{opacity:0}100.00%{opacity:0}}.p2{animation:p2 10.0s linear infinite}@keyframes p3{0.00%{opacity:0}-1.00%{opacity:0}-0.99%{opacity:1}22.00%{opacity:1}22.01%{opacity:0}100.00%{opacity:0}}.p3{animation:p3 10.0s linear infinite}@keyframes p4{0.00%{opacity:0}22.00%{opacity:0}22.01%{opacity:1}50.00%{opacity:1}50.01%{opacity:0}100.00%{opacity:0}}.p4{animation:p4 10.0s linear infinite}@keyframes p5{0.00%{opacity:0}50.00%{opacity:0}50.01%{opacity:1}100.00%{opacity:1}100.01%{opacity:0}100.00%{opacity:0}}.p5{animation:p5 10.0s linear infinite}@keyframes n1{0.00%{stroke:#3fb950}50.00%{stroke:#3fb950}50.01%{stroke:#232a33}100.00%{stroke:#232a33}}.n1{animation:n1 10.0s linear infinite}@keyframes n2{0.00%{stroke:#232a33;stroke-dasharray:5 4}22.00%{stroke:#ffb000;stroke-dasharray:0}50.00%{stroke:#ffb000}50.01%{stroke:#3fb950}100.00%{stroke:#3fb950}}.n2{animation:n2 10.0s linear infinite}@keyframes la{0.00%{stroke-opacity:.7}50.00%{stroke-opacity:.7}50.01%{stroke-opacity:.08}100.00%{stroke-opacity:.08}}.la{animation:la 10.0s linear infinite}@keyframes lb{0.00%{stroke-opacity:.08}50.00%{stroke-opacity:.08}50.01%{stroke-opacity:.7}100.00%{stroke-opacity:.7}}.lb{animation:lb 10.0s linear infinite}@keyframes ga{0.00%{opacity:1}50.00%{opacity:1}51.00%{opacity:0}99.50%{opacity:0}100.00%{opacity:1}}.ga{animation:ga 10.0s linear infinite}@keyframes gb{0.00%{opacity:0}49.50%{opacity:0}50.00%{opacity:1}100.00%{opacity:1}}.gb{animation:gb 10.0s linear infinite}@keyframes l0{0.00%{opacity:0}4.00%{opacity:0}4.01%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.l0{animation:l0 10.0s linear infinite}@keyframes l1{0.00%{opacity:0}10.00%{opacity:0}10.01%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.l1{animation:l1 10.0s linear infinite}@keyframes l2{0.00%{opacity:0}16.00%{opacity:0}16.01%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.l2{animation:l2 10.0s linear infinite}@keyframes l3{0.00%{opacity:0}24.00%{opacity:0}24.01%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.l3{animation:l3 10.0s linear infinite}@keyframes l4{0.00%{opacity:0}50.00%{opacity:0}50.01%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.l4{animation:l4 10.0s linear infinite}@keyframes l5{0.00%{opacity:0}56.00%{opacity:0}56.01%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.l5{animation:l5 10.0s linear infinite}@keyframes l6{0.00%{opacity:0}62.00%{opacity:0}62.01%{opacity:1}96.00%{opacity:1}100.00%{opacity:0}}.l6{animation:l6 10.0s linear infinite}</style>
+<defs><clipPath id="c"><rect width="1200" height="330" rx="14"/></clipPath><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern><linearGradient id="scanl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".035"/></linearGradient></defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="330" fill="#0a0c10"/><rect width="1200" height="330" fill="url(#g)"/>
+<rect width="1200" height="30" fill="#ffb000"/>
+<text x="16" y="20" font-size="13" fill="#000" class="b" >POSITION 03 · PLATFORM</text>
+<text x="1184" y="20" font-size="12" fill="#000" class="b" text-anchor="end" >Autokade/NanoPaaS ↗</text>
+<text x="40" y="80" font-size="36" fill="#e6edf3" class="b" >NanoPaaS</text>
+<text x="40" y="108" font-size="15" fill="#6e7681" >git push → build → scan → health-check → atomic traffic swap</text>
+<rect x="40" y="180" width="130" height="60" rx="6" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/><text x="105.0" y="205" font-size="14" fill="#e6edf3" class="b" text-anchor="middle" >clients</text><text x="105.0" y="224" font-size="11" fill="#6e7681" text-anchor="middle" >curl every 500ms</text>
+<rect x="290" y="180" width="170" height="60" rx="6" fill="#0f1318" stroke="#ffb000" stroke-width="1.5"/><text x="375.0" y="205" font-size="14" fill="#e6edf3" class="b" text-anchor="middle" >Caddy</text><text x="375.0" y="224" font-size="11" fill="#6e7681" text-anchor="middle" >reverse proxy</text>
+<rect class="n1" x="600" y="140" width="210" height="56" rx="6" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/><text x="705.0" y="165" font-size="14" fill="#e6edf3" class="b" text-anchor="middle" >v1 · 15618ce</text><text x="705.0" y="184" font-size="11" fill="#6e7681" text-anchor="middle" ></text>
+<rect class="n2" x="600" y="226" width="210" height="56" rx="6" fill="#0f1318" stroke="#232a33" stroke-width="1.5"/><text x="705.0" y="251" font-size="14" fill="#e6edf3" class="b" text-anchor="middle" >v2 · 55ae0b6</text><text x="705.0" y="270" font-size="11" fill="#6e7681" text-anchor="middle" ></text>
+<g class="p1"><text x="705.0" y="184" font-size="11" fill="#3fb950" class="b" text-anchor="middle" >● LIVE</text></g>
+<g class="p2"><text x="705.0" y="184" font-size="11" fill="#6e7681" class="b" text-anchor="middle" >drained · kept for rollback</text></g>
+<g class="p3"><text x="705.0" y="270" font-size="11" fill="#6e7681" class="b" text-anchor="middle" >starting…</text></g>
+<g class="p4"><text x="705.0" y="270" font-size="11" fill="#ffb000" class="b" text-anchor="middle" >GET /healthz … 200 ✓</text></g>
+<g class="p5"><text x="705.0" y="270" font-size="11" fill="#3fb950" class="b" text-anchor="middle" >● LIVE</text></g>
+<path d="M170,210 H290" stroke="#232a33" stroke-width="2" fill="none"/>
+<path class="la" d="M460,210 C530,210 530,168 600,168" stroke="#3fb950" stroke-width="2" fill="none"/>
+<path class="lb" d="M460,210 C530,210 530,254 600,254" stroke="#3fb950" stroke-width="2" fill="none"/>
+<circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.00s" repeatCount="indefinite" path="M170,210 H290"/></circle>
+<circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.10s" repeatCount="indefinite" path="M170,210 H290"/></circle>
+<circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.20s" repeatCount="indefinite" path="M170,210 H290"/></circle>
+<circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.30s" repeatCount="indefinite" path="M170,210 H290"/></circle>
+<circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.40s" repeatCount="indefinite" path="M170,210 H290"/></circle>
+<g class="ga"><circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.000s" repeatCount="indefinite" path="M460,210 C530,210 530,168 600,168"/></circle></g>
+<g class="gb"><circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.000s" repeatCount="indefinite" path="M460,210 C530,210 530,254 600,254"/></circle></g>
+<g class="ga"><circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.125s" repeatCount="indefinite" path="M460,210 C530,210 530,168 600,168"/></circle></g>
+<g class="gb"><circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.125s" repeatCount="indefinite" path="M460,210 C530,210 530,254 600,254"/></circle></g>
+<g class="ga"><circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.250s" repeatCount="indefinite" path="M460,210 C530,210 530,168 600,168"/></circle></g>
+<g class="gb"><circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.250s" repeatCount="indefinite" path="M460,210 C530,210 530,254 600,254"/></circle></g>
+<g class="ga"><circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.375s" repeatCount="indefinite" path="M460,210 C530,210 530,168 600,168"/></circle></g>
+<g class="gb"><circle r="4" fill="#58a6ff"><animateMotion dur="0.5s" begin="0.375s" repeatCount="indefinite" path="M460,210 C530,210 530,254 600,254"/></circle></g>
+<rect x="850" y="128" width="310" height="182" rx="6" fill="#05070a" stroke="#232a33"/>
+<text x="862" y="148" font-size="12" fill="#ffb000" class="b" >$ git push paas main</text>
+<g class="l0"><text x="862" y="172" font-size="12" fill="#e6edf3" >-----&gt; jenkins build @ 55ae0b6</text></g>
+<g class="l1"><text x="914" y="191" font-size="12" fill="#3fb950" >trivy: 0 HIGH/CRITICAL</text></g>
+<g class="l2"><text x="862" y="210" font-size="12" fill="#e6edf3" >-----&gt; start on 127.0.0.1:36089</text></g>
+<g class="l3"><text x="914" y="229" font-size="12" fill="#3fb950" >healthz 200 ✓</text></g>
+<g class="l4"><text x="862" y="248" font-size="12" fill="#58a6ff" >-----&gt; caddy swap → v2 (atomic)</text></g>
+<g class="l5"><text x="914" y="267" font-size="12" fill="#6e7681" >old release kept</text></g>
+<g class="l6"><text x="914" y="286" font-size="12" fill="#3fb950" >dropped requests: 0</text></g>
+<text x="40" y="296" font-size="30" fill="#3fb950" class="b" >0</text><text x="66" y="286" font-size="12" fill="#e6edf3" >dropped requests across deploy + rollback</text><text x="66" y="302" font-size="12" fill="#6e7681" >a version that can't boot = a failed deploy, not an outage</text>
+<text x="1160" y="80" font-size="13" fill="#6e7681" text-anchor="end" >~900 lines · zero deps</text>
+<rect class="scan" style="--h:330px" width="1200" height="40" fill="url(#scanl)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="329" rx="14" fill="none" stroke="#232a33"/>
+</svg>

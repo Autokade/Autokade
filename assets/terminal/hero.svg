@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Chinmay Shandilya: quant, data science, ML and DevOps. Open to a 6-month internship, graduating May 2027.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+.b{font-weight:700}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.fadein{animation:fadein .6s ease-out both}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}}
+.pop{animation:pop .35s ease-out both}
+@keyframes pop{from{opacity:0}}
+.draw{stroke-dasharray:2000;animation:draw 2.4s ease-out both}
+@keyframes draw{from{stroke-dashoffset:2000}to{stroke-dashoffset:0}}
+.scan{animation:scan 6s linear infinite}
+@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(var(--h))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.tick{animation:tick 38s linear infinite}@keyframes tick{to{transform:translateX(-1500px)}}.type{animation:type 2.2s steps(25) 1.2s both}@keyframes type{to{transform:translateX(237px)}}.cur{animation:cur 2.2s steps(25) 1.2s both,blink 1s steps(1) 3.4s infinite}@keyframes cur{to{transform:translateX(227px)}}</style>
+<defs><clipPath id="c"><rect width="1200" height="420" rx="14"/></clipPath><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern><linearGradient id="scanl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".035"/></linearGradient></defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="420" fill="#0a0c10"/><rect width="1200" height="420" fill="url(#g)"/>
+<rect width="1200" height="30" fill="#ffb000"/>
+<rect x="10" y="6" width="90" height="18" fill="#000" fill-opacity=".12" rx="2"/>
+<text x="16" y="19" font-size="12" fill="#000" class="b" >1) PROFILE</text>
+<rect x="114.0" y="6" width="106" height="18" fill="#000" fill-opacity=".12" rx="2"/>
+<text x="120.0" y="19" font-size="12" fill="#000" class="b" >2) POSITIONS</text>
+<rect x="233.6" y="6" width="82" height="18" fill="#000" fill-opacity=".12" rx="2"/>
+<text x="239.6" y="19" font-size="12" fill="#000" class="b" >3) STATUS</text>
+<rect x="329.8" y="6" width="90" height="18" fill="#000" fill-opacity=".12" rx="2"/>
+<text x="335.8" y="19" font-size="12" fill="#000" class="b" >4) GIT LOG</text>
+<text x="1080" y="20" font-size="12" fill="#000" class="b" text-anchor="end" >AUTOKADE &lt;GO&gt;</text>
+<circle class="pulse" cx="1104" cy="15" r="4" fill="#b80000"/>
+<text x="1184" y="20" font-size="12" fill="#000" class="b" text-anchor="end" >LIVE</text>
+<rect y="30" width="1200" height="30" fill="#05070a"/>
+<line x1="0" y1="60" x2="1200" y2="60" stroke="#232a33"/>
+<g class="tick"><text x="0" y="50" font-size="13" textLength="1500" lengthAdjust="spacing"><tspan fill="#ffb000" font-weight="700">ARVIA</tspan><tspan fill="#3fb950"> ▲ 9 MODELS</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">INFRAPULSE</tspan><tspan fill="#3fb950"> ▲ 11 ADRs</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">NANOPAAS</tspan><tspan fill="#3fb950"> ▲ 0 DROPPED REQS</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">UAV</tspan><tspan fill="#3fb950"> ▲ +30% PATH ACC</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">TRIVY</tspan><tspan fill="#58a6ff"> ▼ 0 HIGH/CRIT SHIPPED</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">AZ-900</tspan><tspan fill="#58a6ff"> ● CERTIFIED</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">SLEEP</tspan><tspan fill="#f85149"> ▼ -3.2%</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">COFFEE</tspan><tspan fill="#3fb950"> ▲ +12.0%</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">GRAD</tspan><tspan fill="#ffb000"> ● MAY 2027</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">K8S</tspan><tspan fill="#bc8cff"> ▲ LOADING…</tspan><tspan fill="#6e7681">   │   </tspan></text><text x="1500" y="50" font-size="13" textLength="1500" lengthAdjust="spacing"><tspan fill="#ffb000" font-weight="700">ARVIA</tspan><tspan fill="#3fb950"> ▲ 9 MODELS</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">INFRAPULSE</tspan><tspan fill="#3fb950"> ▲ 11 ADRs</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">NANOPAAS</tspan><tspan fill="#3fb950"> ▲ 0 DROPPED REQS</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">UAV</tspan><tspan fill="#3fb950"> ▲ +30% PATH ACC</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">TRIVY</tspan><tspan fill="#58a6ff"> ▼ 0 HIGH/CRIT SHIPPED</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">AZ-900</tspan><tspan fill="#58a6ff"> ● CERTIFIED</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">SLEEP</tspan><tspan fill="#f85149"> ▼ -3.2%</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">COFFEE</tspan><tspan fill="#3fb950"> ▲ +12.0%</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">GRAD</tspan><tspan fill="#ffb000"> ● MAY 2027</tspan><tspan fill="#6e7681">   │   </tspan><tspan fill="#ffb000" font-weight="700">K8S</tspan><tspan fill="#bc8cff"> ▲ LOADING…</tspan><tspan fill="#6e7681">   │   </tspan></text></g>
+<text x="40" y="108" font-size="13" fill="#ffb000" class="b" >CHIN IN <tspan fill="#000"> </tspan></text>
+<rect x="102" y="95" width="76" height="18" fill="#ffb000"/><text x="108" y="108" font-size="13" fill="#000" class="b" >&lt;EQUITY&gt;</text>
+<text x="190" y="108" font-size="13" fill="#6e7681" >DES  · security description</text>
+<text x="40" y="160" font-size="44" fill="#e6edf3" class="b fadein" >CHINMAY SHANDILYA</text>
+<text x="40" y="194" font-size="18" fill="#58a6ff" class="fadein" style="animation-delay:.2s">Quant <tspan fill="#444c56">·</tspan> Data Science <tspan fill="#444c56">·</tspan> ML <tspan fill="#444c56">·</tspan> DevOps</text>
+<g class="fadein" style="animation-delay:0.40s"><text x="40" y="236" font-size="13" fill="#ffb000" >EXCHANGE</text><text x="150" y="236" font-size="14" fill="#e6edf3" >Thapar Institute · B.Tech CSE</text></g>
+<g class="fadein" style="animation-delay:0.52s"><text x="40" y="262" font-size="13" fill="#ffb000" >MATURITY</text><text x="150" y="262" font-size="14" fill="#e6edf3" >May 2027</text></g>
+<g class="fadein" style="animation-delay:0.64s"><text x="40" y="288" font-size="13" fill="#ffb000" >SEEKING</text><text x="150" y="288" font-size="14" fill="#3fb950" >6-month full-time internship</text></g>
+<g class="fadein" style="animation-delay:0.76s"><text x="40" y="314" font-size="13" fill="#ffb000" >SECTORS</text><text x="150" y="314" font-size="14" fill="#e6edf3" >quant research · python · SRE</text></g>
+<g class="fadein" style="animation-delay:0.88s"><text x="40" y="340" font-size="13" fill="#ffb000" >LISTED</text><text x="150" y="340" font-size="14" fill="#e6edf3" >Patiala, IN</text></g>
+<g class="fadein" style="animation-delay:1.00s"><text x="40" y="366" font-size="13" fill="#ffb000" >RATING</text><text x="150" y="366" font-size="14" fill="#3fb950" class="b" >▲ STRONG BUY</text></g>
+<circle class="pulse" cx="300" cy="361" r="4" fill="#3fb950"/>
+<rect x="640" y="84" width="520" height="268" rx="6" fill="#0f1318" stroke="#232a33"/>
+<text x="654" y="106" font-size="13" fill="#ffb000" class="b" >CHIN</text><text x="696" y="106" font-size="12" fill="#6e7681" >skill index · 2023 → now · illustrative</text>
+<text x="1146" y="106" font-size="13" fill="#3fb950" class="b" text-anchor="end" >▲ +∞%</text>
+<line x1="640" y1="118" x2="1160" y2="118" stroke="#232a33"/>
+<line x1="660" y1="134.0" x2="1100" y2="134.0" stroke="#fff" stroke-opacity=".05"/>
+<line x1="660" y1="180.0" x2="1100" y2="180.0" stroke="#fff" stroke-opacity=".05"/>
+<line x1="660" y1="226.0" x2="1100" y2="226.0" stroke="#fff" stroke-opacity=".05"/>
+<line x1="660" y1="272.0" x2="1100" y2="272.0" stroke="#fff" stroke-opacity=".05"/>
+<line x1="660" y1="318.0" x2="1100" y2="318.0" stroke="#fff" stroke-opacity=".05"/>
+<g class="pop" style="animation-delay:0.30s"><line x1="666.5" y1="304.6" x2="666.5" y2="309.3" stroke="#f85149"/><rect x="662.3" y="305.0" width="8.3" height="3.7" fill="#f85149"/></g>
+<g class="pop" style="animation-delay:0.37s"><line x1="679.4" y1="306.8" x2="679.4" y2="308.9" stroke="#3fb950"/><rect x="675.3" y="308.7" width="8.3" height="1.5" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:0.44s"><line x1="692.4" y1="304.3" x2="692.4" y2="309.7" stroke="#3fb950"/><rect x="688.2" y="307.8" width="8.3" height="1.5" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:0.51s"><line x1="705.3" y1="305.1" x2="705.3" y2="311.9" stroke="#f85149"/><rect x="701.2" y="307.8" width="8.3" height="3.0" fill="#f85149"/></g>
+<g class="pop" style="animation-delay:0.58s"><line x1="718.2" y1="304.6" x2="718.2" y2="313.1" stroke="#3fb950"/><rect x="714.1" y="306.2" width="8.3" height="4.6" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:0.65s"><line x1="731.2" y1="293.6" x2="731.2" y2="307.6" stroke="#3fb950"/><rect x="727.0" y="297.0" width="8.3" height="9.3" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:0.72s"><line x1="744.1" y1="288.3" x2="744.1" y2="298.0" stroke="#3fb950"/><rect x="740.0" y="289.6" width="8.3" height="7.3" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:0.79s"><line x1="757.1" y1="284.0" x2="757.1" y2="289.9" stroke="#3fb950"/><rect x="752.9" y="284.2" width="8.3" height="5.4" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:0.86s"><line x1="770.0" y1="272.5" x2="770.0" y2="285.1" stroke="#3fb950"/><rect x="765.9" y="274.1" width="8.3" height="10.1" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:0.93s"><line x1="782.9" y1="267.5" x2="782.9" y2="274.5" stroke="#3fb950"/><rect x="778.8" y="272.2" width="8.3" height="1.9" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.00s"><line x1="795.9" y1="265.8" x2="795.9" y2="273.4" stroke="#3fb950"/><rect x="791.7" y="267.1" width="8.3" height="5.1" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.07s"><line x1="808.8" y1="261.7" x2="808.8" y2="267.9" stroke="#3fb950"/><rect x="804.7" y="262.6" width="8.3" height="4.5" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.14s"><line x1="821.8" y1="260.4" x2="821.8" y2="264.3" stroke="#3fb950"/><rect x="817.6" y="261.0" width="8.3" height="1.6" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.21s"><line x1="834.7" y1="251.0" x2="834.7" y2="262.2" stroke="#3fb950"/><rect x="830.6" y="252.7" width="8.3" height="8.4" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.28s"><line x1="847.6" y1="250.2" x2="847.6" y2="253.0" stroke="#3fb950"/><rect x="843.5" y="251.4" width="8.3" height="1.5" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.35s"><line x1="860.6" y1="245.1" x2="860.6" y2="256.5" stroke="#3fb950"/><rect x="856.4" y="245.8" width="8.3" height="5.6" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.42s"><line x1="873.5" y1="234.7" x2="873.5" y2="247.0" stroke="#3fb950"/><rect x="869.4" y="235.1" width="8.3" height="10.7" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.49s"><line x1="886.5" y1="226.2" x2="886.5" y2="237.9" stroke="#3fb950"/><rect x="882.3" y="227.3" width="8.3" height="7.9" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.56s"><line x1="899.4" y1="219.2" x2="899.4" y2="228.8" stroke="#3fb950"/><rect x="895.3" y="220.2" width="8.3" height="7.1" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.63s"><line x1="912.4" y1="213.8" x2="912.4" y2="222.3" stroke="#3fb950"/><rect x="908.2" y="214.6" width="8.3" height="5.5" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.70s"><line x1="925.3" y1="204.8" x2="925.3" y2="216.8" stroke="#3fb950"/><rect x="921.2" y="205.4" width="8.3" height="9.2" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.77s"><line x1="938.2" y1="201.0" x2="938.2" y2="207.5" stroke="#3fb950"/><rect x="934.1" y="201.4" width="8.3" height="4.0" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.84s"><line x1="951.2" y1="199.2" x2="951.2" y2="206.6" stroke="#f85149"/><rect x="947.0" y="201.4" width="8.3" height="3.2" fill="#f85149"/></g>
+<g class="pop" style="animation-delay:1.91s"><line x1="964.1" y1="198.3" x2="964.1" y2="207.4" stroke="#3fb950"/><rect x="960.0" y="199.6" width="8.3" height="5.0" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:1.98s"><line x1="977.1" y1="194.2" x2="977.1" y2="201.2" stroke="#3fb950"/><rect x="972.9" y="194.6" width="8.3" height="5.1" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:2.05s"><line x1="990.0" y1="185.9" x2="990.0" y2="195.3" stroke="#3fb950"/><rect x="985.9" y="187.9" width="8.3" height="6.6" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:2.12s"><line x1="1002.9" y1="183.6" x2="1002.9" y2="192.9" stroke="#3fb950"/><rect x="998.8" y="185.2" width="8.3" height="2.8" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:2.19s"><line x1="1015.9" y1="176.8" x2="1015.9" y2="185.7" stroke="#3fb950"/><rect x="1011.7" y="181.7" width="8.3" height="3.5" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:2.26s"><line x1="1028.8" y1="167.9" x2="1028.8" y2="182.5" stroke="#3fb950"/><rect x="1024.7" y="171.8" width="8.3" height="9.9" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:2.33s"><line x1="1041.8" y1="164.4" x2="1041.8" y2="176.2" stroke="#3fb950"/><rect x="1037.6" y="164.5" width="8.3" height="7.4" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:2.40s"><line x1="1054.7" y1="155.9" x2="1054.7" y2="164.7" stroke="#3fb950"/><rect x="1050.6" y="155.9" width="8.3" height="8.5" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:2.47s"><line x1="1067.6" y1="154.1" x2="1067.6" y2="156.2" stroke="#3fb950"/><rect x="1063.5" y="154.1" width="8.3" height="1.8" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:2.54s"><line x1="1080.6" y1="142.7" x2="1080.6" y2="161.2" stroke="#3fb950"/><rect x="1076.4" y="143.3" width="8.3" height="10.7" fill="#3fb950"/></g>
+<g class="pop" style="animation-delay:2.61s"><line x1="1093.5" y1="138.9" x2="1093.5" y2="143.4" stroke="#3fb950"/><rect x="1089.4" y="139.4" width="8.3" height="4.0" fill="#3fb950"/></g>
+<polyline class="draw" style="animation-delay:.4s;animation-duration:2.6s" points="666.5,308.8 679.4,308.7 692.4,308.4 705.3,309.0 718.2,308.5 731.2,306.6 744.1,303.4 757.1,299.3 770.0,293.7 782.9,287.2 795.9,280.7 808.8,275.0 821.8,270.2 834.7,265.0 847.6,261.2 860.6,256.8 873.5,251.4 886.5,245.6 899.4,238.8 912.4,232.4 925.3,224.7 938.2,217.3 951.2,212.2 964.1,207.6 977.1,203.4 990.0,198.9 1002.9,195.6 1015.9,192.3 1028.8,186.8 1041.8,180.9 1054.7,174.5 1067.6,168.9 1080.6,161.9 1093.5,154.8" fill="none" stroke="#ffb000" stroke-width="1.6" stroke-opacity=".9"/>
+<g class="pop" style="animation-delay:2.7s"><line x1="660" y1="139.4" x2="1104" y2="139.4" stroke="#3fb950" stroke-dasharray="3 3" stroke-opacity=".6"/><rect x="1106" y="129.4" width="46" height="20" rx="3" fill="#3fb950"/><text x="1129" y="143.8673502139843" font-size="12" fill="#000" class="b" text-anchor="middle" >HIRE</text></g>
+<text x="735.0" y="338" font-size="11" fill="#6e7681" text-anchor="middle" >2023</text>
+<text x="845.0" y="338" font-size="11" fill="#6e7681" text-anchor="middle" >2024</text>
+<text x="955.0" y="338" font-size="11" fill="#6e7681" text-anchor="middle" >2025</text>
+<text x="1065.0" y="338" font-size="11" fill="#6e7681" text-anchor="middle" >2026</text>
+<text x="654" y="342" font-size="11" fill="#ffb000" >— MA(6)</text>
+<line x1="0" y1="376" x2="1200" y2="376" stroke="#232a33"/>
+<rect y="376" width="1200" height="44" fill="#05070a"/>
+<text x="40" y="403" font-size="15" fill="#ffb000" class="b" >&gt; CHIN &lt;EQUITY&gt; HIRE &lt;GO&gt;</text>
+<rect class="type" x="38" y="384" width="237" height="28" fill="#05070a"/>
+<rect class="cur" x="40" y="388" width="9" height="20" fill="#ffb000"/>
+<text x="1160" y="403" font-size="12" fill="#6e7681" text-anchor="end" >type HELP for contact info ↓</text>
+<rect class="scan" style="--h:420px" width="1200" height="40" fill="url(#scanl)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="419" rx="14" fill="none" stroke="#232a33"/>
+</svg>
